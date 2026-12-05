@@ -1,0 +1,8 @@
+# Codex project config for vault-prospector
+# Codex reads repo-level config from .codex/config.toml in trusted projects.
+# Repo instructions live in AGENTS.md, which Codex reads natively.
+
+# HCS Governance MCP — remote Streamable HTTP server.
+
+[mcp_servers.hcs-governance]
+url = "https://mcp.hybridsolutions.cloud/mcp"
