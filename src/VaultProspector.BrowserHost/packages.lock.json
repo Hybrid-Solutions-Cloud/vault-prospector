@@ -4,13 +4,13 @@
     "net10.0-windows10.0.19041": {
       "Microsoft.Win32.SystemEvents": {
         "type": "Transitive",
-        "resolved": "10.0.10",
-        "contentHash": "IY0lTfC2uVwTizjtGgQ03ViwyXGQ9lMDblzB889/HyguAZJ2J8pRrjPown8h2eJe8WFc8nh+BUEsEPkshzizYQ=="
+        "resolved": "11.0.1",
+        "contentHash": "V0QFnRdBLVD0idD1Fq88jypOfAjkZEeoAlrAiszlexiUddE2yylYZqQaLjZt1J1/AaggKuTY1We6IaLxiK654Q=="
       },
       "System.Security.Cryptography.ProtectedData": {
         "type": "Transitive",
-        "resolved": "10.0.10",
-        "contentHash": "BKt0SQgq2lq3ESE68jkeLwv95ypANrPDtkTOIFGcnhg2aRUeUUBDrQlkVDZctrg1WenVcvn5P5XZnuYI7q6rFQ=="
+        "resolved": "11.0.1",
+        "contentHash": "+gV7Rrx2fQXRfCxeXqMTOaaWOpvRy6E/6iy2tnNiY3bjoptXHEZMP+PP/+xVdBi8uERH31u4nJk0lhKOh75yyA=="
       },
       "vaultprospector.application": {
         "type": "Project",
@@ -28,8 +28,8 @@
       "vaultprospector.platform": {
         "type": "Project",
         "dependencies": {
-          "Microsoft.Win32.SystemEvents": "[10.0.10, )",
-          "System.Security.Cryptography.ProtectedData": "[10.0.10, )",
+          "Microsoft.Win32.SystemEvents": "[11.0.1, )",
+          "System.Security.Cryptography.ProtectedData": "[11.0.1, )",
           "VaultProspector.Application": "[0.1.0, )",
           "VaultProspector.BrowserProtocol": "[0.1.0, )"
         }
