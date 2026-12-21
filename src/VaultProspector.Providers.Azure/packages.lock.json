@@ -59,20 +59,21 @@
       },
       "Microsoft.Identity.Client": {
         "type": "Direct",
-        "requested": "[4.90.0, )",
-        "resolved": "4.90.0",
-        "contentHash": "oc5A0jmu083T3OW1JVYMrM1rekIL8SkBRB/byMMQjFuYlRZsMh3wDeCwwrz9sGI6XlP5BIqO7XWgjPpF3reF5A==",
+        "requested": "[4.94.0, )",
+        "resolved": "4.94.0",
+        "contentHash": "o3+yOmUZ+cIN40eUiOntyJHR0ZWRYCXOfnHJ2pgLKLPpZ97Ih4PcH1KzM8TZpE+Nx+//zQC70zatM3LLNYbrjA==",
         "dependencies": {
+          "Microsoft.Bcl.Cryptography": "10.0.16",
           "Microsoft.IdentityModel.Abstractions": "8.14.0"
         }
       },
       "Microsoft.Identity.Client.Extensions.Msal": {
         "type": "Direct",
-        "requested": "[4.90.0, )",
-        "resolved": "4.90.0",
-        "contentHash": "/L7b+fNF+ITSw3SPlbgE7ax2MqVg/a60kHsDooKUbjYDdX88COTTwE20qRPT84fykehBTSmP7LSxh6b5hwIEOw==",
+        "requested": "[4.94.0, )",
+        "resolved": "4.94.0",
+        "contentHash": "B9Xm9exHCKK8Mm3xsEjM8zpy2Lk51LI8netTVi2oMl4t3SDvIPV82UJBdyS7reBN4yTlFgstda2Aubke2Bl6aA==",
         "dependencies": {
-          "Microsoft.Identity.Client": "4.90.0",
+          "Microsoft.Identity.Client": "4.94.0",
           "System.Security.Cryptography.ProtectedData": "4.5.0"
         }
       },
@@ -94,6 +95,11 @@
         "type": "Transitive",
         "resolved": "10.0.3",
         "contentHash": "TV62UsrJZPX6gbt3c4WrtXh7bmaDIcMqf9uft1cc4L6gJXOU07hDGEh+bFQh/L2Az0R1WVOkiT66lFqS6G2NmA=="
+      },
+      "Microsoft.Bcl.Cryptography": {
+        "type": "Transitive",
+        "resolved": "10.0.16",
+        "contentHash": "RwBTKBhOWE9vu8iX9RQPoEooRSaBwGdQMK+fRRjzan21cmjstnitC5d31xmxzdtXnpxXSFVhw1GZFOIo7NTHkA=="
       },
       "Microsoft.Extensions.Configuration.Abstractions": {
         "type": "Transitive",
